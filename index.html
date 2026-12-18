@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modazone — modern, zamansız ve özgün stilin adresi.">
+  <title>Modazone | Yeni Nesil Moda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Modazone ana sayfa">
+      <span class="brand-mark">M</span>
+      <span>MODAZONE</span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#koleksiyon">Koleksiyon</a>
+      <a href="#hikaye">Hikayemiz</a>
+      <a href="#magaza">Mağaza</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" type="button" aria-label="Sepeti aç">Sepet <span id="cart-count">0</span></button>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil menü">
+    <a href="#koleksiyon">Koleksiyon</a>
+    <a href="#hikaye">Hikayemiz</a>
+    <a href="#magaza">Mağaza</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Yeni sezon / 2026</p>
+        <h1>Tarzını<br><em>kendin belirle.</em></h1>
+        <p class="hero-text">Günlük hayatın ritmine uyum sağlayan, cesur kesimler ve zamansız parçalar.</p>
+        <a class="text-link" href="#koleksiyon">Koleksiyonu keşfet <span>↗</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85" alt="Modern şehir modasıyla poz veren model">
+        <figcaption>01 — Şehir Editi</figcaption>
+      </figure>
+    </section>
+
+    <section class="ticker" aria-label="Marka mesajları">
+      <div>
+        <span>Zamansız tasarım</span><b>✦</b><span>Özgün kesimler</span><b>✦</b><span>Sürdürülebilir yaklaşım</span><b>✦</b>
+        <span>Zamansız tasarım</span><b>✦</b><span>Özgün kesimler</span><b>✦</b><span>Sürdürülebilir yaklaşım</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="collection" id="koleksiyon">
+      <div class="section-heading">
+        <p class="eyebrow">Seçkiler</p>
+        <h2>Bu sezon öne çıkanlar</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card product-card--wide">
+          <a href="#magaza" class="product-image">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85" alt="Siyah modern ceket">
+            <span>Keşfet ↗</span>
+          </a>
+          <div class="product-meta"><h3>Modern Sıfır</h3><p>Reset koleksiyonu</p></div>
+        </article>
+        <article class="product-card">
+          <a href="#magaza" class="product-image">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Renkli butik kıyafetleri">
+            <span>Keşfet ↗</span>
+          </a>
+          <div class="product-meta"><h3>Gün Işığı</h3><p>Renkli günler için</p></div>
+        </article>
+        <article class="product-card">
+          <a href="#magaza" class="product-image">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Minimal gardırop parçaları">
+            <span>Keşfet ↗</span>
+          </a>
+          <div class="product-meta"><h3>Soft Lines</h3><p>Zamansız siluetler</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="hikaye">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=85" alt="Atelierde moda tasarımı">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Biz kimiz</p>
+        <h2>Giyim bir ifade biçimi.</h2>
+        <p>Modazone, herkesin kendi hikâyesini özgürce anlatabilmesi için doğdu. Sadelik, kalite ve karakteri bir araya getiriyoruz.</p>
+        <a class="text-link" href="#magaza">Hikâyemizi keşfet <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="shop" id="magaza">
+      <div class="shop-heading">
+        <div>
+          <p class="eyebrow">Mağaza</p>
+          <h2>Yeni sezon.<br>Yeni enerji.</h2>
+        </div>
+        <p class="shop-intro">Gardırobunu güncelleyecek seçilmiş parçalar. Sınırlı sayıdaki sezonluk koleksiyon, temiz kesimler ve rahat kullanım üzerine tasarlandı.</p>
+      </div>
+
+      <div class="filters" aria-label="Ürün kategorileri">
+        <button class="filter active" type="button" data-filter="all">Tümü</button>
+        <button class="filter" type="button" data-filter="ust">Üst giyim</button>
+        <button class="filter" type="button" data-filter="alt">Alt giyim</button>
+        <button class="filter" type="button" data-filter="aksesuar">Aksesuar</button>
+      </div>
+
+      <div class="catalog" aria-live="polite">
+        <article class="catalog-card" data-category="ust">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85" alt="Siyah oversize ceket"><span>Yeni</span></div>
+          <div class="catalog-info"><div><h3>Forma Ceket</h3><p>Siyah / Oversize</p></div><strong>₺2.850</strong></div>
+          <button class="add-button" type="button" data-product="Forma Ceket">Sepete ekle <span>+</span></button>
+        </article>
+        <article class="catalog-card" data-category="ust">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=85" alt="Kahverengi deri ceket"><span>Yeni</span></div>
+          <div class="catalog-info"><div><h3>Atelier Deri Ceket</h3><p>Toprak / Regular</p></div><strong>₺4.200</strong></div>
+          <button class="add-button" type="button" data-product="Atelier Deri Ceket">Sepete ekle <span>+</span></button>
+        </article>
+        <article class="catalog-card" data-category="alt">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=800&q=85" alt="Bej geniş paça pantolon"></div>
+          <div class="catalog-info"><div><h3>Wide Pants</h3><p>Kum / Geniş paça</p></div><strong>₺1.950</strong></div>
+          <button class="add-button" type="button" data-product="Wide Pants">Sepete ekle <span>+</span></button>
+        </article>
+        <article class="catalog-card" data-category="ust">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=85" alt="Minimal kırık beyaz kazak"></div>
+          <div class="catalog-info"><div><h3>Soft Knit</h3><p>Kırık beyaz / Relaxed</p></div><strong>₺1.650</strong></div>
+          <button class="add-button" type="button" data-product="Soft Knit">Sepete ekle <span>+</span></button>
+        </article>
+        <article class="catalog-card" data-category="alt">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1588117260148-b47818741c4a?auto=format&fit=crop&w=800&q=85" alt="Modern siyah etek"><span>Limited</span></div>
+          <div class="catalog-info"><div><h3>Column Etek</h3><p>Siyah / Midi</p></div><strong>₺1.750</strong></div>
+          <button class="add-button" type="button" data-product="Column Etek">Sepete ekle <span>+</span></button>
+        </article>
+        <article class="catalog-card" data-category="aksesuar">
+          <div class="catalog-image"><img src="https://images.unsplash.com/photo-1559563458-527698bf5295?auto=format&fit=crop&w=800&q=85" alt="Minimal deri çanta"></div>
+          <div class="catalog-info"><div><h3>Frame Çanta</h3><p>Siyah / Mini</p></div><strong>₺2.300</strong></div>
+          <button class="add-button" type="button" data-product="Frame Çanta">Sepete ekle <span>+</span></button>
+        </article>
+      </div>
+      <p class="cart-toast" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand brand--footer" href="#top"><span class="brand-mark">M</span><span>MODAZONE</span></a>
+    <p>© 2026 Modazone</p>
+    <div><a href="#">Instagram</a><a href="#">Pinterest</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
